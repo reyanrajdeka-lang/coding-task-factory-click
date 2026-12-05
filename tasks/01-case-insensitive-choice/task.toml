@@ -1,0 +1,17 @@
+# Task 1 - Case Insensitive Choice
+
+[task]
+name = "01-case-insensitive-choice"
+instruction_path = "instruction.md"
+
+[environment]
+dockerfile = "environment/Dockerfile"
+base_commit = "8.1.7"
+repo = "https://github.com/pallets/click.git"
+
+[tests]
+test_command = "pytest tests/test_new.py -v"
+
+[validation]
+nop_expected = 0.0
+oracle_expected = 1.0
